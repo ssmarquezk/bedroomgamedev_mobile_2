@@ -1,0 +1,7 @@
+{
+  "name": "bedroomgamedev_mobile_2",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
