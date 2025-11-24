@@ -1,0 +1,25 @@
+.tutorial-container {
+  padding: 16px;
+}
+
+.tutorial-body {
+  white-space: pre-wrap;
+  line-height: 1.6;
+  margin: 16px 0;
+}
+
+.tutorial-meta {
+  margin-top: 24px;
+  padding-top: 16px;
+  border-top: 1px solid var(--ion-color-medium);
+}
+
+.no-tutorial {
+  padding: 16px;
+  text-align: center;
+}
+
+h3 {
+  color: var(--ion-color-primary);
+  margin: 16px 0 8px 0;
+}

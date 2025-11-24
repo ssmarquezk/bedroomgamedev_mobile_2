@@ -1,0 +1,162 @@
+
+
+.register-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  padding: 1rem 1.5rem 2rem;
+  background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
+}
+
+.header-section {
+  position: relative;
+  margin-bottom: 2rem;
+}
+
+.back-button {
+  --color: #9ca3af;
+  --color-hover: #ffffff;
+  position: absolute;
+  top: 0;
+  left: -0.5rem;
+  z-index: 10;
+}
+
+.logo-section {
+  text-align: center;
+  margin-top: 2rem;
+}
+
+.logo-icon {
+  font-size: 3rem;
+  color: #6366f1;
+  margin-bottom: 1rem;
+}
+
+.app-title {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin: 0 0 0.5rem 0;
+  letter-spacing: -0.02em;
+}
+
+.app-subtitle {
+  font-size: 0.9rem;
+  color: #a1a1aa;
+  margin: 0;
+  font-weight: 400;
+}
+
+.register-form {
+  width: 100%;
+  max-width: 400px;
+  margin: 0 auto;
+  flex: 1;
+}
+
+.form-item {
+  --background: transparent;
+  --border-color: #374151;
+  --color: #ffffff;
+  --placeholder-color: #9ca3af;
+  margin-bottom: 1.25rem;
+  border-radius: 12px;
+  
+  &.item-has-focus {
+    --border-color: #6366f1;
+  }
+}
+
+.form-item ion-label {
+  --color: #e5e7eb;
+  font-weight: 500;
+}
+
+.form-item ion-input {
+  --color: #ffffff;
+  --placeholder-color: #9ca3af;
+}
+
+.form-item ion-icon {
+  color: #9ca3af;
+  margin-right: 0.75rem;
+}
+
+.terms-section {
+  display: flex;
+  align-items: flex-start;
+  margin: 1.5rem 0;
+  gap: 0.75rem;
+}
+
+.terms-checkbox {
+  --background: transparent;
+  --background-checked: #6366f1;
+  --border-color: #374151;
+  --border-color-checked: #6366f1;
+  --checkmark-color: #ffffff;
+  margin-top: 0.125rem;
+}
+
+.terms-label {
+  --color: #e5e7eb;
+  font-size: 0.875rem;
+  line-height: 1.4;
+  flex: 1;
+}
+
+.terms-link {
+  color: #6366f1;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.register-button {
+  --background: #6366f1;
+  --background-hover: #5855eb;
+  --background-activated: #4f46e5;
+  --color: #ffffff;
+  --border-radius: 12px;
+  height: 48px;
+  font-weight: 600;
+  margin-top: 1rem;
+  text-transform: none;
+  letter-spacing: 0.025em;
+  
+  &.button-disabled {
+    --background: #374151;
+    --color: #6b7280;
+  }
+}
+
+.footer-links {
+  margin-top: 1.5rem;
+  text-align: center;
+}
+
+.footer-links ion-button {
+  --color: #9ca3af;
+  --color-hover: #ffffff;
+  text-transform: none;
+  font-weight: 400;
+}
+
+/* Responsive adjustments */
+@media (max-width: 480px) {
+  .register-container {
+    padding: 0.5rem 1rem 1.5rem;
+  }
+  
+  .logo-icon {
+    font-size: 2.5rem;
+  }
+  
+  .app-title {
+    font-size: 1.5rem;
+  }
+  
+  .form-item {
+    margin-bottom: 1rem;
+  }
+}

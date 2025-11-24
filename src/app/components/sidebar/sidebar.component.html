@@ -1,0 +1,48 @@
+<ion-menu contentId="main-content" class="ion-color-dark">
+  <ion-header class="ion-color-dark">
+    <ion-toolbar color="dark">
+      <ion-title>BedroomGameDev</ion-title>
+    </ion-toolbar>
+  </ion-header>
+  
+  <ion-content color="dark">
+    <ion-list color="dark">
+      <ion-menu-toggle>
+        <ion-item button (click)="navigateTo('/tutoriales')" color="dark">
+          <ion-icon name="library-outline" slot="start"></ion-icon>
+          <ion-label>Tutoriales</ion-label>
+        </ion-item>
+      </ion-menu-toggle>
+      
+      <ion-menu-toggle>
+        <ion-item button (click)="navigateTo('/mis-tutoriales')" color="dark">
+          <ion-icon name="bookmark-outline" slot="start"></ion-icon>
+          <ion-label>Mis Tutoriales</ion-label>
+        </ion-item>
+      </ion-menu-toggle>
+      
+      <ion-menu-toggle>
+        <ion-item button (click)="navigateTo('/crear-tutorial')" color="dark">
+          <ion-icon name="add-circle-outline" slot="start"></ion-icon>
+          <ion-label>Crear Tutorial</ion-label>
+        </ion-item>
+      </ion-menu-toggle>
+      
+      <ion-menu-toggle>
+        <ion-item button (click)="navigateTo('/mi-cuenta')" color="dark">
+          <ion-icon name="person-outline" slot="start"></ion-icon>
+          <ion-label>Mi Cuenta</ion-label>
+        </ion-item>
+      </ion-menu-toggle>
+      
+      <ion-item-divider color="dark"></ion-item-divider>
+      
+      <ion-menu-toggle>
+        <ion-item button (click)="logout()" color="danger">
+          <ion-icon name="log-out-outline" slot="start"></ion-icon>
+          <ion-label>Cerrar Sesión</ion-label>
+        </ion-item>
+      </ion-menu-toggle>
+    </ion-list>
+  </ion-content>
+</ion-menu>

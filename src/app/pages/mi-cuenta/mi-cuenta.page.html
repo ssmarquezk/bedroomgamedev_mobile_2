@@ -1,0 +1,52 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-menu-button></ion-menu-button>
+    </ion-buttons>
+    <ion-title>Mi Cuenta</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content>
+  <div class="page-content">
+    <div class="profile-section">
+      <div class="avatar-container">
+        <img [src]="profileImage || 'assets/default-avatar.png'" alt="Foto de perfil" class="avatar">
+        <ion-button fill="clear" (click)="changeProfilePhoto()" class="camera-button">
+          <ion-icon name="camera"></ion-icon>
+        </ion-button>
+      </div>
+      
+      <ion-item>
+        <ion-label position="stacked">Nombre</ion-label>
+        <ion-input [(ngModel)]="profile.name" placeholder="Tu nombre"></ion-input>
+      </ion-item>
+      
+      <ion-item>
+        <ion-label position="stacked">Email</ion-label>
+        <ion-input [(ngModel)]="profile.email" type="email" placeholder="tu@email.com"></ion-input>
+      </ion-item>
+      
+      <ion-button expand="block" (click)="saveProfile()" class="save-button">
+        Guardar Perfil
+      </ion-button>
+    </div>
+    
+    <div class="location-section">
+      <h3>Ubicación</h3>
+      <ion-button expand="block" fill="outline" (click)="getCurrentLocation()">
+        <ion-icon name="location" slot="start"></ion-icon>
+        Obtener Ubicación Actual
+      </ion-button>
+      
+      @if (currentLocation) {
+        <ion-card>
+          <ion-card-content>
+            <p><strong>Latitud:</strong> {{ currentLocation.latitude }}</p>
+            <p><strong>Longitud:</strong> {{ currentLocation.longitude }}</p>
+          </ion-card-content>
+        </ion-card>
+      }
+    </div>
+  </div>
+</ion-content>

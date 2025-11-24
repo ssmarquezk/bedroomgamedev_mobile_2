@@ -1,0 +1,33 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-menu-button></ion-menu-button>
+    </ion-buttons>
+    <ion-title>Crear Tutorial</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content>
+  <div class="page-content">
+    <form (ngSubmit)="saveTutorial()">
+      <ion-item>
+        <ion-label position="stacked">Nombre del Tutorial</ion-label>
+        <ion-input [(ngModel)]="tutorial.nombre" name="nombre" required></ion-input>
+      </ion-item>
+      
+      <ion-item>
+        <ion-label position="stacked">Descripción</ion-label>
+        <ion-textarea [(ngModel)]="tutorial.descripcion" name="descripcion" rows="3" required></ion-textarea>
+      </ion-item>
+      
+      <ion-item>
+        <ion-label position="stacked">Cuerpo del Tutorial</ion-label>
+        <ion-textarea [(ngModel)]="tutorial.cuerpo" name="cuerpo" rows="6" required></ion-textarea>
+      </ion-item>
+      
+      <ion-button expand="block" type="submit" [disabled]="!isFormValid()" class="save-button">
+        Crear Tutorial
+      </ion-button>
+    </form>
+  </div>
+</ion-content>

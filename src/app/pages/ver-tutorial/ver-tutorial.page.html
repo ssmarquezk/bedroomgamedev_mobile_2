@@ -1,0 +1,50 @@
+<ion-header [translucent]="true">
+  <ion-toolbar color="dark">
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/tutoriales"></ion-back-button>
+    </ion-buttons>
+    <ion-title>Ver Tutorial</ion-title>
+    <ion-buttons slot="end">
+      <ion-menu-button></ion-menu-button>
+    </ion-buttons>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true" color="dark">
+  <div *ngIf="tutorial" class="tutorial-container">
+    <ion-card color="medium">
+      <ion-img *ngIf="tutorial.imagen" [src]="tutorial.imagen" alt="Imagen del tutorial"></ion-img>
+      
+      <ion-card-header>
+        <ion-card-title>{{ tutorial.nombre }}</ion-card-title>
+      </ion-card-header>
+
+      <ion-card-content>
+        <h3>Descripción</h3>
+        <p>{{ tutorial.descripcion }}</p>
+        
+        <h3>Contenido</h3>
+        <div class="tutorial-body">
+          {{ tutorial.cuerpo }}
+        </div>
+        
+        <div class="tutorial-meta">
+          <p><strong>Creado:</strong> {{ tutorial.createdAt | date:'medium' }}</p>
+        </div>
+      </ion-card-content>
+    </ion-card>
+
+    <div class="actions">
+      <ion-button fill="outline" (click)="downloadTutorial()">Descargar</ion-button>
+    </div>
+  </div>
+
+  <div *ngIf="!tutorial" class="no-tutorial">
+    <ion-card color="medium">
+      <ion-card-content>
+        <p>Tutorial no encontrado</p>
+        <ion-button (click)="goBack()" fill="outline">Volver</ion-button>
+      </ion-card-content>
+    </ion-card>
+  </div>
+</ion-content>

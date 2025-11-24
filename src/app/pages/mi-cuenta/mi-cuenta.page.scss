@@ -1,0 +1,42 @@
+.page-content {
+  padding: 1rem;
+}
+
+.profile-section {
+  margin-bottom: 2rem;
+}
+
+.avatar-container {
+  position: relative;
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.avatar {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid var(--ion-color-primary);
+}
+
+.camera-button {
+  position: absolute;
+  bottom: 0;
+  right: calc(50% - 80px);
+  --background: var(--ion-color-primary);
+  --color: white;
+  --border-radius: 50%;
+  width: 40px;
+  height: 40px;
+}
+
+.save-button {
+  margin-top: 1rem;
+}
+
+.location-section h3 {
+  margin: 1rem 0;
+  font-size: 1.2rem;
+  font-weight: 600;
+}
